@@ -21,7 +21,7 @@ def main():
       failures.append(f"{page.name}: not linked from index.md")
   if failures:
     print("Docs failures:")
-    for failures in failures;
+    for failures in failures:
       print(f" - {failures}")
     sys.exit(1)
   print(f"All {len(pages)} pages pass the docs checks")
