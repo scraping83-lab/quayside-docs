@@ -21,9 +21,16 @@ jobs:
           python-version: "3.12"
       - name: Build the docs site
         run: python scripts/build_docs.py
-
+  check:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python scripts/check_docs.py
   deploy:
-    needs: [build]
+    needs: [check, build]
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     environment:
