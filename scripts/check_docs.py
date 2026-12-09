@@ -3,7 +3,7 @@ import re
 import sys
 from pathlib import Path
 DOCS = Path("docs")
-LINK = re.complie(r"\]\(([^)#\s]+)(?:#[^)]*)?\)")
+LINK = re.compile(r"\]\(([^)#\s]+)(?:#[^)]*)?\)")
 def main():
   pages = sorted(DOCS.glob("*.md"))
   index = (DOCS / "index.md").read_text()
@@ -22,7 +22,7 @@ def main():
   if failures:
     print("Docs failures:")
     for failures in failures:
-      print(f" - {failures}")
+      print(f"- {failures}")
     sys.exit(1)
   print(f"All {len(pages)} pages pass the docs checks")
 if __name__ == "__main__":
