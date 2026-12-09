@@ -6,3 +6,5 @@ Everything you need to install Quayside and wire it into your team's workflow.
 - [Configuration](configuration.md)
 - [Webhooks](webhooks.md)
 - [Troubleshooting](troubleshooting.md)
+- [Deployment previous](deploy.md)
+- [Rollbacks](rollbacks.md)
